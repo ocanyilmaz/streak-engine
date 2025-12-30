@@ -1,0 +1,22 @@
+{
+  "name": "streak-engine",
+  "version": "1.0.0",
+  "description": "A pure, deterministic TypeScript engine to calculate daily streak statistics.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "streak",
+    "typescript",
+    "engine",
+    "logic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.1"
+  }
+}
